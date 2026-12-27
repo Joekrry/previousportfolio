@@ -4,15 +4,14 @@ const WorkExperience = () => {
   const experiences = [
     {
       id: 1,
-      company: "CoreFlow Operations and NFFCTrust",
-      position: "Systems Developer (part-time)",
-      location: "Remote",
-      startDate: "Feb 2026",
-      endDate: "May 2026",
+      company: "Davis Derby Limited",
+      position: "Software Engineer",
+      startDate: "Dec 2026",
+      endDate: "Present",
       responsibilities: [
-        "Creating and consulting documentation and requirements to develop software solutions for clients.",
-        "Developing systems from a user perspective to ensure usability and functionality.",
-        "Developing the NFFC Trust website using CoreFlow Operations platform"
+        "Java engineer on TruckLog, owning Java development for a fleet and warehouse management system in use on 50,000+ trucks.",
+        "Maintain TruckLog's legacy system, established in 1995.",
+        "Work with TruckLog's RFID access-control and impact-detection hardware alongside the software."
       ]
     },
   ];
@@ -40,7 +39,6 @@ const WorkExperience = () => {
                   <span className="experience-dates">
                     {exp.startDate} - {exp.endDate}
                   </span>
-                  <span className="experience-location">{exp.location}</span>
                 </div>
               </div>
               <ul className="experience-responsibilities">
